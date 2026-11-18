@@ -9,3 +9,8 @@ Some files (such as project 2 training data CSV) are not included as they are to
 Stage 3
 ----------
 -data files not included in this due to size
+
+Stage 4
+----------
+-data files not included (this includes the Glove files)
+-used glove 100 for this
