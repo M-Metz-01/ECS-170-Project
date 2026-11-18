@@ -1,0 +1,77 @@
+==================== RNN (final train loss 1.4386, next-word acc 0.6362, perplexity 4.21) ====================
+start words      : what did the
+generated        : what did the 0 say to the 8? nice belt!
+closest training : what did the 0 say to the 8? nice belt!
+similarity 1.000 | exact copy of a training joke: True | start words in training: True | word pairs seen in training: 100.0%
+
+start words      : why did the
+generated        : why did the chicken cross the road? to get to the other slide
+closest training : why did the chicken cross the playground? to get to the other slide
+similarity 0.929 | exact copy of a training joke: False | start words in training: True | word pairs seen in training: 100.0%
+
+start words      : did you hear
+generated        : did you hear about the guy who invented a knife? an investigator!
+closest training : did you hear about the guy who invented a knife that can cut four loaves of bread at once? he's calling it the " four loaf cleaver. "
+similarity 0.489 | exact copy of a training joke: False | start words in training: True | word pairs seen in training: 92.3%
+
+start words      : how do you
+generated        : how do you make a tissue dance? you put a boogie in it.
+closest training : how do you make a tissue dance? you put a little boogie in it.:)
+similarity 0.909 | exact copy of a training joke: False | start words in training: True | word pairs seen in training: 100.0%
+
+start words      : my cat wants
+generated        : my cat wants to chase this today... i'm alright though, " i'm glad we're on the same page. "
+closest training : my girlfriend told me she was leaving me because i keep pretending to be a transformer... i said, no, wait! i can change!
+similarity 0.281 | exact copy of a training joke: False | start words in training: False | word pairs seen in training: 92.3%
+
+==================== LSTM (final train loss 1.2536, next-word acc 0.6903, perplexity 3.50) ====================
+start words      : what did the
+generated        : what did the fish say when it hit the wall? dam.
+closest training : what did the fish say when it hit the wall? dam.
+similarity 1.000 | exact copy of a training joke: True | start words in training: True | word pairs seen in training: 100.0%
+
+start words      : why did the
+generated        : why did the chicken cross the road? to get to the other slide
+closest training : why did the chicken cross the playground? to get to the other slide
+similarity 0.929 | exact copy of a training joke: False | start words in training: True | word pairs seen in training: 100.0%
+
+start words      : did you hear
+generated        : did you hear about the kidnapping recently? the goatherd woke him up.
+closest training : did you hear about the kidnapping recently? the goatherd woke him up.
+similarity 1.000 | exact copy of a training joke: True | start words in training: True | word pairs seen in training: 100.0%
+
+start words      : how do you
+generated        : how do you make a tissue dance? you put a little boogie in it.
+closest training : how do you make a tissue dance? you put a little boogie in it.:)
+similarity 0.941 | exact copy of a training joke: False | start words in training: True | word pairs seen in training: 100.0%
+
+start words      : my cat wants
+generated        : my cat wants to help but i didn't want anything for birthday i'll tell you.
+closest training : my girlfriend told me she didn't want anything for birthday i didn't give her anything: o # thuglife
+similarity 0.410 | exact copy of a training joke: False | start words in training: False | word pairs seen in training: 94.1%
+
+==================== GRU (final train loss 1.1488, next-word acc 0.7064, perplexity 3.15) ====================
+start words      : what did the
+generated        : what did the fish say when it hit the wall? dam
+closest training : what did the fish say when it hit the wall? dam
+similarity 1.000 | exact copy of a training joke: True | start words in training: True | word pairs seen in training: 100.0%
+
+start words      : why did the
+generated        : why did the chicken cross the road? to get to the moron's house. * knock knock knock knock knock knock * ^ ^ whose ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^
+closest training : why did the chicken cross the road? to get to the moron's house. * knock knock * ^ ^ whose ^ ^ there? * the chicken... *
+similarity 0.575 | exact copy of a training joke: False | start words in training: True | word pairs seen in training: 100.0%
+
+start words      : did you hear
+generated        : did you hear about the kidnapping recently? the goatherd woke him up.
+closest training : did you hear about the kidnapping recently? the goatherd woke him up.
+similarity 1.000 | exact copy of a training joke: True | start words in training: True | word pairs seen in training: 100.0%
+
+start words      : how do you
+generated        : how do you make a tissue dance? you put a boogie in it! (not sure of the spelling, heard it from someone).).
+closest training : how do you make a tissue dance? you put a boogie in it! (not sure of the spelling, heard it from someone).
+similarity 0.966 | exact copy of a training joke: False | start words in training: True | word pairs seen in training: 100.0%
+
+start words      : my cat wants
+generated        : my cat wants to chase his son an bike in his bike... it's a lousy plaque.
+closest training : my dental hygienist retired after working 55 years... all she got was a lousy plaque...
+similarity 0.381 | exact copy of a training joke: False | start words in training: False | word pairs seen in training: 75.0%

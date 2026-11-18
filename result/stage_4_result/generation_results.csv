@@ -1,0 +1,16 @@
+model,start_words,generated,closest_training_joke,similarity,exact_copy,start_in_training,bigrams_seen
+RNN,what did the,what did the 0 say to the 8? nice belt!,what did the 0 say to the 8? nice belt!,1.0,True,True,1.0
+RNN,why did the,why did the chicken cross the road? to get to the other slide,why did the chicken cross the playground? to get to the other slide,0.9285714285714286,False,True,1.0
+RNN,did you hear,did you hear about the guy who invented a knife? an investigator!,"did you hear about the guy who invented a knife that can cut four loaves of bread at once? he's calling it the "" four loaf cleaver. """,0.4888888888888889,False,True,0.9230769230769231
+RNN,how do you,how do you make a tissue dance? you put a boogie in it.,how do you make a tissue dance? you put a little boogie in it.:),0.9090909090909091,False,True,1.0
+RNN,my cat wants,"my cat wants to chase this today... i'm alright though, "" i'm glad we're on the same page. ""","my girlfriend told me she was leaving me because i keep pretending to be a transformer... i said, no, wait! i can change!",0.2807017543859649,False,False,0.9230769230769231
+LSTM,what did the,what did the fish say when it hit the wall? dam.,what did the fish say when it hit the wall? dam.,1.0,True,True,1.0
+LSTM,why did the,why did the chicken cross the road? to get to the other slide,why did the chicken cross the playground? to get to the other slide,0.9285714285714286,False,True,1.0
+LSTM,did you hear,did you hear about the kidnapping recently? the goatherd woke him up.,did you hear about the kidnapping recently? the goatherd woke him up.,1.0,True,True,1.0
+LSTM,how do you,how do you make a tissue dance? you put a little boogie in it.,how do you make a tissue dance? you put a little boogie in it.:),0.9411764705882353,False,True,1.0
+LSTM,my cat wants,my cat wants to help but i didn't want anything for birthday i'll tell you.,my girlfriend told me she didn't want anything for birthday i didn't give her anything: o # thuglife,0.41025641025641024,False,False,0.9411764705882353
+GRU,what did the,what did the fish say when it hit the wall? dam,what did the fish say when it hit the wall? dam,1.0,True,True,1.0
+GRU,why did the,why did the chicken cross the road? to get to the moron's house. * knock knock knock knock knock knock * ^ ^ whose ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^,why did the chicken cross the road? to get to the moron's house. * knock knock * ^ ^ whose ^ ^ there? * the chicken... *,0.5747126436781609,False,True,1.0
+GRU,did you hear,did you hear about the kidnapping recently? the goatherd woke him up.,did you hear about the kidnapping recently? the goatherd woke him up.,1.0,True,True,1.0
+GRU,how do you,"how do you make a tissue dance? you put a boogie in it! (not sure of the spelling, heard it from someone).).","how do you make a tissue dance? you put a boogie in it! (not sure of the spelling, heard it from someone).",0.9655172413793104,False,True,1.0
+GRU,my cat wants,my cat wants to chase his son an bike in his bike... it's a lousy plaque.,my dental hygienist retired after working 55 years... all she got was a lousy plaque...,0.38095238095238093,False,False,0.75
