@@ -1,0 +1,4 @@
+dataset,accuracy,precision_weighted,recall_weighted,f1_weighted,precision_macro,recall_macro,f1_macro,precision_micro,recall_micro,f1_micro
+cora,0.8190,0.8200,0.8190,0.8180,0.8200,0.8190,0.8180,0.8190,0.8190,0.8190
+citeseer,0.6400,0.6488,0.6400,0.6376,0.6488,0.6400,0.6376,0.6400,0.6400,0.6400
+pubmed,0.8067,0.8091,0.8067,0.8067,0.8091,0.8067,0.8067,0.8067,0.8067,0.8067
